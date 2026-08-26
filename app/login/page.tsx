@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { GoogleSignInButton } from "@/components/google-sign-in-button";
@@ -34,6 +35,15 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
           </p>
         )}
       </div>
+
+      <footer className="flex items-center gap-4 text-xs text-muted-foreground">
+        <Link href="/privacy" className="underline-offset-4 hover:underline">
+          プライバシーポリシー
+        </Link>
+        <Link href="/terms" className="underline-offset-4 hover:underline">
+          利用規約
+        </Link>
+      </footer>
     </main>
   );
 }
